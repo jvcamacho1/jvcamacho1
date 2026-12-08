@@ -5,19 +5,20 @@
 </p>
 
 <p align="center">
-  <a href="https://jvcamacho1.github.io"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-jvcamacho1.github.io-0F766E?style=for-the-badge&logo=googlechrome&logoColor=white"></a>
+  <a href="https://jvcamacho.dev"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-jvcamacho.dev-0F766E?style=for-the-badge&logo=googlechrome&logoColor=white"></a>
   <a href="https://www.linkedin.com/in/jvcamacho/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-jvcamacho-0A66C2?style=for-the-badge"></a>
   <a href="mailto:jv_camacho@hotmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-jv__camacho%40hotmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white"></a>
-  <a href="https://jvcamacho1.github.io/cv/resume-en.pdf"><img alt="Résumé" src="https://img.shields.io/badge/R%C3%A9sum%C3%A9-PDF-4A5568?style=for-the-badge&logo=readdotcv&logoColor=white"></a>
+  <a href="https://jvcamacho.dev/cv/resume-en.pdf"><img alt="Résumé" src="https://img.shields.io/badge/R%C3%A9sum%C3%A9-PDF-4A5568?style=for-the-badge&logo=readdotcv&logoColor=white"></a>
 </p>
 
 ## About me
 
 I'm a Computer Engineer (UTFPR) working with data since 2022. I design, build, and optimize **batch and streaming data pipelines** on AWS and Hadoop, delivered as code with **Terraform** and **GitHub Actions**.
 
-- 🏗️ At **GFT**, I helped democratize **60+ AWS accounts** and **200+ tables** into a client's **Data Mesh**, and built Terraform templates for Glue jobs, Lambda ingestion, and RDS snapshots.
+- 🏗️ At **GFT**, embedded in a client's team, I designed and built a production pipeline with a **50+ TB** historical load and incremental monthly runs, turning a data scientist's prototype of 80+ queries into a data product. The client's external research costs fell by **30%** in the following month.
+- 🧩 I also support the data engine of a team with **100+ data products**, and previously brought **60+ AWS accounts** and **200+ tables** into the client's **Data Mesh**.
 - 🔁 At **Tata Consultancy Services**, I migrated SQL Server and SAS routines to Hadoop (Hive, Oozie) and later to **AWS Glue with PySpark**, saving **940 hours/year** of processing and automating 10+ KPIs for 7 departments.
-- ☁️ AWS Certified Cloud Practitioner.
+- 🎓 **AWS Certified Data Engineer – Associate**, **Claude Certified Developer – Foundations**, and AWS Certified Cloud Practitioner.
 - 🌱 Currently deepening my skills in **Airflow** and **dbt**.
 
 ## Featured projects
@@ -25,7 +26,7 @@ I'm a Computer Engineer (UTFPR) working with data since 2022. I design, build, a
 | Project | What it is | Stack |
 |---|---|---|
 | 📈 **indicadores-br**<br>[dashboard](https://jvcamacho.dev/indicadores-br/) · [code](https://github.com/jvcamacho1/indicadores-br) | ELT pipeline for Brazilian economic indicators (Central Bank and IBGE APIs): monthly Airflow DAG with backfill, layered dbt models with tests and docs, published as a static dashboard. | Airflow · dbt · PostgreSQL · Docker · GitHub Actions |
-| 🧭 **Portfolio**<br>[jvcamacho1.github.io](https://jvcamacho1.github.io) · [code](https://github.com/jvcamacho1/jvcamacho1.github.io) | Bilingual (PT/EN) portfolio with my experience, stack, and projects. | HTML · CSS · JavaScript |
+| 🧭 **Portfolio**<br>[jvcamacho.dev](https://jvcamacho.dev) · [code](https://github.com/jvcamacho1/jvcamacho1.github.io) | Bilingual (PT/EN) portfolio with my experience, stack, and projects. | HTML · CSS · JavaScript |
 
 ## Tech stack
 
@@ -61,4 +62,4 @@ CodinGame **Coding Speed: Legend** (2023) · 3rd place at UTFPR's XIII Idea Fair
 
 ---
 
-<p align="center"><sub>More about my work at <a href="https://jvcamacho1.github.io">jvcamacho1.github.io</a></sub></p>
+<p align="center"><sub>More about my work at <a href="https://jvcamacho.dev">jvcamacho.dev</a></sub></p>
